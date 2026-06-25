@@ -1,0 +1,160 @@
+/* Configurações Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #ef5350; /* Vermelho Pokémon */
+    color: white;
+    padding: 30px 0;
+    text-align: center;
+    border-bottom: 5px solid #2a2a2a;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 5px;
+    letter-spacing: 2px;
+}
+
+/* Menu de Navegação */
+nav {
+    background-color: #2a2a2a; /* Preto Pokébola */
+    padding: 10px 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ffcb05; /* Amarelo Pikachu */
+}
+
+/* Layout Principal (Flexbox) */
+.main-content {
+    display: flex;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    gap: 30px;
+}
+
+/* Área dos Posts */
+.posts {
+    flex: 3;
+}
+
+.post {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    border-left: 5px solid #ef5350;
+}
+
+.post h2 {
+    color: #2a2a2a;
+    margin-bottom: 10px;
+}
+
+.post .date {
+    font-size: 0.85rem;
+    color: #777;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.post p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.post .read-more {
+    color: #ef5350;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.post .read-more:hover {
+    text-decoration: underline;
+}
+
+/* Barra Lateral */
+.sidebar {
+    flex: 1;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    height: fit-content;
+}
+
+.sidebar h3 {
+    color: #ef5350;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #f4f4f4;
+    padding-bottom: 5px;
+}
+
+.sidebar p {
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar ul li {
+    margin-bottom: 8px;
+}
+
+.sidebar ul li a {
+    color: #2a2a2a;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.sidebar ul li a:hover {
+    color: #ef5350;
+}
+
+/* Rodapé */
+footer {
+    background-color: #2a2a2a;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: auto;
+    font-size: 0.9rem;
+}
